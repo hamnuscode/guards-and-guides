@@ -1,0 +1,11 @@
+{
+  "name": "guards-guides-site",
+  "private": true,
+  "description": "Guards & Guides Security Services static site",
+  "scripts": {
+    "build": "echo 'Static site — no compile step'",
+    "dev": "npx --yes serve . -l 5173",
+    "start": "npx --yes serve . -l 5173",
+    "deploy": "npx --yes vercel --prod"
+  }
+}

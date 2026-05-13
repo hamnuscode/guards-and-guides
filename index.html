@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Guards & Guides Security Services (Pvt.) Ltd.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&family=Barlow:wght@400;500;600&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo" onclick="showPage('home')">
+      <div class="nav-logo-icon"><span>GG</span></div>
+      <div class="nav-logo-text">
+        <div class="brand">GUARDS & GUIDES</div>
+        <div class="sub">Security Services (Pvt.) Ltd.</div>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a class="nav-link active" onclick="showPage('home')">Home</a>
+      <a class="nav-link" onclick="showPage('about')">About</a>
+      <a class="nav-link" onclick="showPage('services')">Services</a>
+      <a class="nav-link" onclick="showPage('why')">Why Us</a>
+      <a class="nav-link" onclick="showPage('contact')">Contact</a>
+    </div>
+    <a class="nav-cta" onclick="showPage('contact')">Get Quote →</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobile-nav">
+  <a class="mobile-nav-link" onclick="showPage('home'); closeMobileNav()">Home</a>
+  <a class="mobile-nav-link" onclick="showPage('about'); closeMobileNav()">About</a>
+  <a class="mobile-nav-link" onclick="showPage('services'); closeMobileNav()">Services</a>
+  <a class="mobile-nav-link" onclick="showPage('why'); closeMobileNav()">Why Us</a>
+  <a class="mobile-nav-link" onclick="showPage('contact'); closeMobileNav()">Contact</a>
+</div>
+
+<!-- Floating CTA -->
+<button id="floating-cta" onclick="showPage('contact')">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+  Get Quote
+</button>
+
+<!-- ================================================================
+     PAGE: HOME
+     ================================================================ -->
+<div id="page-home" class="page active">
+
+  <!-- Hero -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-left">
+      <div class="hero-pulse" aria-hidden="true"></div>
+      <div class="hero-left-glow" aria-hidden="true"></div>
+      <div class="eyebrow reveal hero-eyebrow">Licensed Security Company · Islamabad</div>
+      <h1 class="hero-h1 reveal reveal-delay-1">
+        STRIVING<br>
+        <em>FOR</em>
+        EXCELLENCE
+      </h1>
+      <p class="hero-sub reveal reveal-delay-2">Pakistan's trusted source for professional security guards, gatehouse attendants, events security, and commercial & industrial protection.</p>
+      <div class="hero-btns reveal reveal-delay-3">
+        <a class="btn btn-red" onclick="showPage('contact')">Request Assessment →</a>
+        <a class="btn btn-outline" onclick="showPage('services')">View Services</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-img-wrap">
+        <img
+          class="hero-img"
+          src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=88"
+          srcset="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=88 900w,
+                  https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=88 1400w,
+                  https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=88 1920w"
+          sizes="(max-width: 1024px) 100vw, 50vw"
+          width="1600"
+          height="1067"
+          alt="Modern city skyline representing corporate and urban security coverage"
+          fetchpriority="high"
+          decoding="async"
+        >
+      </div>
+      <div class="hero-right-overlay"></div>
+      <div class="hero-corner-accent" aria-hidden="true"></div>
+      <div class="hero-badge">Armed · Trained · Licensed</div>
+    </div>
+  </section>
+
+  <!-- Stats Strip -->
+  <div class="stats-strip">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-num">13+</div>
+          <div class="stat-label">Years of Experience</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-1">
+          <div class="stat-num">500+</div>
+          <div class="stat-label">Trained Personnel</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-2">
+          <div class="stat-num">100+</div>
+          <div class="stat-label">Sites Secured</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-3">
+          <div class="stat-num">24/7</div>
+          <div class="stat-label">Command & Control</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services Overview -->
+  <section class="section services-overview">
+    <div class="container">
+      <div style="text-align:center; max-width:600px; margin:0 auto;">
+        <h2 class="section-title white reveal">OUR SECURITY SOLUTIONS</h2>
+        <div class="red-rule center"></div>
+      </div>
+      <div class="services-cards">
+        <div class="service-card reveal">
+          <div class="service-card-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+          </div>
+          <h3>GUARD SERVICES</h3>
+          <p>Highly trained armed and unarmed security personnel for every security requirement.</p>
+          <ul>
+            <li>Personal Guards & Close Protection</li>
+            <li>Building & Compound Security</li>
+            <li>Mobile Escort Services</li>
+            <li>Access & Visitor Control</li>
+            <li>Security Surveys & Incident Verification</li>
+          </ul>
+          <a class="service-link" onclick="showPage('services')">Learn More →</a>
+        </div>
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-card-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="3"/><path d="M20.94 11A8.994 8.994 0 0013 3.06V1h-2v2.06A8.994 8.994 0 003.06 11H1v2h2.06A8.994 8.994 0 0011 20.94V23h2v-2.06A8.994 8.994 0 0020.94 13H23v-2h-2.06z"/></svg>
+          </div>
+          <h3>TECHNICAL SECURITY</h3>
+          <p>State-of-the-art electronic security systems and surveillance technology.</p>
+          <ul>
+            <li>CCTV Surveillance Systems</li>
+            <li>Access Control & Walkthrough Gates</li>
+            <li>Metal / Explosive Detection</li>
+            <li>Vehicle / Body X-Ray Scanner</li>
+            <li>Bulletproof Vests & Blast Film</li>
+          </ul>
+          <a class="service-link" onclick="showPage('services')">Learn More →</a>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-card-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 002 2h14a2 2 0 002-2V6a2 2 0 00-2-2zm0 16H5V9h14v11z"/></svg>
+          </div>
+          <h3>CONSULTANCY</h3>
+          <p>Expert intelligence and security advisory services from retired military specialists.</p>
+          <ul>
+            <li>Security Risk Assessment</li>
+            <li>Threat & Vulnerability Analysis</li>
+            <li>Security Protocol Design</li>
+            <li>Staff Training Consultancy</li>
+            <li>Intelligence Advisory Services</li>
+          </ul>
+          <a class="service-link" onclick="showPage('services')">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Teaser -->
+  <section class="section why-teaser">
+    <div class="container">
+      <div class="why-teaser-grid">
+        <div class="why-teaser-text">
+          <h2 class="section-title reveal">MILITARY-GRADE STANDARDS. CORPORATE-GRADE SERVICE.</h2>
+          <div class="red-rule reveal reveal-delay-1"></div>
+          <p class="body-text reveal reveal-delay-2" style="margin-top:8px">Our management team draws from the finest military and law enforcement backgrounds. Every guard is screened, trained, and monitored to deliver service that's second to none — at rates that make sense for your business.</p>
+          <div class="reveal reveal-delay-3" style="margin-top:32px; display:flex; gap:32px;">
+            <div>
+              <div style="font-family:var(--font-display);font-size:20px;color:var(--red);letter-spacing:1px;">MERIT-BASED</div>
+              <div style="font-size:13px;color:var(--muted);margin-top:4px">Guard Selection</div>
+            </div>
+            <div>
+              <div style="font-family:var(--font-display);font-size:20px;color:var(--red);letter-spacing:1px;">EX-MILITARY</div>
+              <div style="font-size:13px;color:var(--muted);margin-top:4px">Core Personnel</div>
+            </div>
+            <div>
+              <div style="font-family:var(--font-display);font-size:20px;color:var(--red);letter-spacing:1px;">24/7</div>
+              <div style="font-size:13px;color:var(--muted);margin-top:4px">Duty Coverage</div>
+            </div>
+          </div>
+          <a class="btn btn-red reveal reveal-delay-4" onclick="showPage('why')" style="margin-top:36px">Our Full Story →</a>
+        </div>
+        <div class="why-teaser-img-wrap reveal reveal-delay-1">
+          <div class="red-square"></div>
+          <div class="why-teaser-vector">
+            <svg viewBox="0 0 400 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Shield body -->
+              <path d="M200 20L40 100V220C40 320 200 400 200 400C200 400 360 320 360 220V100L200 20Z" fill="#1A1F2E" stroke="#C8102E" stroke-width="4"/>
+              <!-- Inner shield -->
+              <path d="M200 50L70 118V218C70 300 200 370 200 370C200 370 330 300 330 218V118L200 50Z" fill="#252B3B" stroke="rgba(200,16,46,0.3)" stroke-width="2"/>
+              <!-- Shield accent stripes -->
+              <path d="M200 80L100 136V218C100 280 200 340 200 340" stroke="rgba(200,16,46,0.15)" stroke-width="40" stroke-linecap="round"/>
+              <!-- Checkmark -->
+              <path d="M150 210L185 245L260 170" stroke="#C8102E" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- Decorative lines -->
+              <line x1="120" y1="140" x2="120" y2="170" stroke="rgba(200,16,46,0.4)" stroke-width="2"/>
+              <line x1="280" y1="140" x2="280" y2="170" stroke="rgba(200,16,46,0.4)" stroke-width="2"/>
+              <!-- Stars -->
+              <circle cx="140" cy="120" r="3" fill="#C8102E" opacity="0.6"/>
+              <circle cx="200" cy="95" r="3" fill="#C8102E" opacity="0.6"/>
+              <circle cx="260" cy="120" r="3" fill="#C8102E" opacity="0.6"/>
+              <!-- Lock icon inside shield -->
+              <rect x="180" y="270" width="40" height="30" rx="4" fill="rgba(200,16,46,0.25)" stroke="#C8102E" stroke-width="2"/>
+              <path d="M190 270V260C190 254 195 248 200 248C205 248 210 254 210 260V270" stroke="#C8102E" stroke-width="2" fill="none"/>
+              <circle cx="200" cy="285" r="3" fill="#C8102E"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2 class="section-title white reveal">READY TO SECURE YOUR PREMISES?</h2>
+      <p class="body-text white reveal reveal-delay-1" style="max-width:520px; margin:16px auto 36px">Our team is available 24/7. Contact us today for a customized security assessment tailored to your specific needs.</p>
+      <a class="btn btn-white reveal reveal-delay-3" onclick="showPage('contact')">Contact Us Now →</a>
+    </div>
+  </section>
+
+</div><!-- /page-home -->
+
+
+<!-- ================================================================
+     PAGE: ABOUT
+     ================================================================ -->
+<div id="page-about" class="page">
+
+  <div class="inner-hero">
+    <div class="container">
+      <h1 class="section-title white reveal">WHO WE ARE</h1>
+      <p class="inner-hero-subtitle reveal reveal-delay-1">Trusted security services since inception — protecting people, property, and peace of mind across Pakistan.</p>
+      <div class="breadcrumb reveal reveal-delay-2">Home › <span>About Us</span></div>
+    </div>
+  </div>
+
+  <!-- Company Intro -->
+  <section class="section" style="background:white">
+    <div class="container">
+      <div class="about-intro-grid">
+        <div>
+          <h2 class="section-title reveal">GUARDS & GUIDES SECURITY SERVICES</h2>
+          <div class="red-rule reveal"></div>
+          <p class="body-text reveal reveal-delay-2" style="margin-top:8px">Guards & Guides Security offers best-in-class services to its customers and employees through a merit-based guards selection criterion and performance-based training — encompassing mental and physical exercises, and a comprehensive monitoring and evaluation framework.</p>
+          <p class="body-text reveal reveal-delay-2" style="margin-top:16px">As a licensed Security Guards Company, we are your number one source for Security Guards, Gatehouse Attendants, Events Security, Commercial and Industrial Security across Pakistan. Our Command & Control Centre operates 24/7 to ensure uninterrupted protection for all our clients.</p>
+          <div class="highlight-box reveal reveal-delay-3">
+            <p>"A licensed Security Guards Company striving for excellence in the field of security services in the private corporate sector — with a commitment to protecting what matters most to our clients."</p>
+          </div>
+        </div>
+        <div class="about-img-stack reveal reveal-delay-2">
+          <div class="red-square"></div>
+          <img class="about-img-main" src="https://images.unsplash.com/photo-1582139329536-e7284fece509?w=600&q=80&fit=crop" alt="Security Personnel">
+          <img class="about-img-secondary" src="https://images.unsplash.com/photo-1563237023-b1e970526dcb?w=400&q=80&fit=crop" alt="Control Room">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CEO Message -->
+  <section class="section ceo-section">
+    <div class="container">
+      <div class="ceo-grid">
+        <div class="ceo-photo reveal">
+          <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=900&q=85" alt="CEO portrait">
+        </div>
+        <div class="ceo-message">
+          <h2 class="section-title reveal">SECURITY IS TRUST — EARNED DAILY</h2>
+          <div class="red-rule reveal"></div>
+          <p class="body-text reveal reveal-delay-2" style="margin-top:10px">At Guards & Guides, we treat every assignment as a responsibility to protect people, property, and reputation. Our focus is simple: disciplined manpower, clear SOPs, and accountable supervision.</p>
+          <p class="body-text reveal reveal-delay-2" style="margin-top:14px">We continue to invest in training, monitoring, and leadership so our clients experience consistent service — day and night — across all regions we operate in.</p>
+          <div class="ceo-sign reveal reveal-delay-3">
+            <div class="ceo-name">CEO — Guards & Guides Security Services</div>
+            <div class="ceo-title">“Striving for Excellence”</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Team -->
+  <section class="section team-section">
+    <div class="container">
+      <div style="text-align:center; margin-bottom:48px">
+        <h2 class="section-title reveal">OUR TEAM</h2>
+      </div>
+      <div class="team-grid">
+        <div class="team-card reveal">
+          <img class="team-avatar" src="https://images.unsplash.com/photo-1550525811-e5869dd03032?auto=format&fit=crop&w=600&q=80" alt="Director Operations">
+          <div class="team-name">Director Operations</div>
+          <div class="team-role">Operations & Deployment</div>
+        </div>
+        <div class="team-card reveal reveal-delay-1">
+          <img class="team-avatar" src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=600&q=80" alt="Head of Training">
+          <div class="team-name">Head of Training</div>
+          <div class="team-role">Recruitment & Training</div>
+        </div>
+        <div class="team-card reveal reveal-delay-2">
+          <img class="team-avatar" src="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?auto=format&fit=crop&w=600&q=80" alt="Compliance Lead">
+          <div class="team-name">Compliance Lead</div>
+          <div class="team-role">Licensing & SOPs</div>
+        </div>
+        <div class="team-card reveal reveal-delay-3">
+          <img class="team-avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" alt="Client Liaison">
+          <div class="team-name">Client Liaison</div>
+          <div class="team-role">Service Quality & Feedback</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vision & Objectives -->
+  <section class="section vision-section">
+    <div class="container">
+      <div style="text-align:center; margin-bottom:48px">
+        <h2 class="section-title reveal">VISION & OBJECTIVES</h2>
+      </div>
+      <div class="vision-grid">
+        <div class="vision-card reveal">
+          <div class="vision-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg>
+          </div>
+          <h3>OUR VISION</h3>
+          <div class="red-rule"></div>
+          <p class="body-text" style="margin-top:12px">To achieve excellence in the field of security services in the private corporate sector. We aspire to be recognized as Pakistan's most trusted and professional security services provider.</p>
+        </div>
+        <div class="vision-card reveal reveal-delay-1">
+          <div class="vision-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+          </div>
+          <h3>OUR OBJECTIVES</h3>
+          <div class="red-rule"></div>
+          <p class="body-text" style="margin-top:12px">We believe in being a customer-oriented company, delivering quality services and fulfilling the need to be safe and secure. By adapting to a dynamic market and responding to changing requirements, we provide a safer future for our stakeholders.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Defining Values -->
+  <section class="section values-section">
+    <div class="container">
+      <div style="text-align:center; margin-bottom:8px">
+        <h2 class="section-title white reveal">THE VALUES WE STAND BY</h2>
+      </div>
+      <div class="values-grid">
+        <div class="value-card reveal">
+          <div class="value-num">01</div>
+          <h4>Customer Satisfaction</h4>
+          <p>Superior value delivery focused on being recognized as the pioneers of Security Services in Pakistan, with client relationships at the heart of everything we do.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-1">
+          <div class="value-num">02</div>
+          <h4>Core Values</h4>
+          <p>Company operating principles built on commitment, high standards of ethics, professionalism, customer satisfaction, and continuous innovation.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-2">
+          <div class="value-num">03</div>
+          <h4>Quality Services</h4>
+          <p>Focus on quality services geared to all levels — from executive protection to individual customers — so they can fully achieve the peace of mind they desire.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-3">
+          <div class="value-num">04</div>
+          <h4>Professionalism</h4>
+          <p>Well experienced, qualified and friendly management specializing in safety and security services, capable of managing all operations and projects efficiently and smoothly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Operations Flow -->
+  <section class="section ops-section">
+    <div class="container">
+      <div style="text-align:center; margin-bottom:8px">
+        <h2 class="section-title reveal">HOW WE OPERATE</h2>
+      </div>
+      <div class="ops-steps">
+        <div class="ops-step reveal"><div class="ops-step-num">01</div><h4>Recruitment</h4></div>
+        <div class="ops-step reveal reveal-delay-1"><div class="ops-step-num">02</div><h4>Training</h4></div>
+        <div class="ops-step reveal reveal-delay-2"><div class="ops-step-num">03</div><h4>Deployment</h4></div>
+        <div class="ops-step reveal reveal-delay-3"><div class="ops-step-num">04</div><h4>Monitoring</h4></div>
+        <div class="ops-step reveal reveal-delay-4"><div class="ops-step-num">05</div><h4>Client Feedback</h4></div>
+        <div class="ops-step reveal" style="transition-delay:0.5s"><div class="ops-step-num">06</div><h4>Corrective Action</h4></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2 class="section-title white reveal">LEARN ABOUT OUR SERVICES</h2>
+      <p class="body-text white reveal reveal-delay-1" style="max-width:480px;margin:16px auto 36px">Explore our comprehensive range of security solutions designed for every requirement.</p>
+      <a class="btn btn-white reveal reveal-delay-2" onclick="showPage('services')">View All Services →</a>
+    </div>
+  </section>
+
+</div><!-- /page-about -->
+
+
+<!-- ================================================================
+     PAGE: SERVICES
+     ================================================================ -->
+<div id="page-services" class="page">
+
+  <div class="inner-hero">
+    <div class="container">
+      <h1 class="section-title white reveal">COMPREHENSIVE SECURITY SOLUTIONS</h1>
+      <p class="inner-hero-subtitle reveal reveal-delay-1">End-to-end guard services, technical security systems, and expert consultancy — tailored to your needs.</p>
+      <div class="breadcrumb reveal reveal-delay-2">Home › <span>Services</span></div>
+    </div>
+  </div>
+
+  <!-- Guard Services -->
+  <section class="section services-detail">
+    <div class="container">
+      <div class="services-layout">
+        <div class="services-sidebar">
+          <a class="sidebar-item active" href="#guard-svc">Guard Services</a>
+          <a class="sidebar-item" href="#tech-svc">Technical Security</a>
+          <a class="sidebar-item" href="#consult-svc">Consultancy</a>
+          <a class="sidebar-item" href="#weapons-svc">Weapons Inventory</a>
+        </div>
+        <div>
+          <div class="service-section-block" id="guard-svc">
+            <h2 class="reveal">GUARD SERVICES</h2>
+            <div class="red-rule reveal"></div>
+            <p class="body-text reveal reveal-delay-2" style="margin-top:8px">Our guard services form the backbone of our security offering. Every guard is carefully selected, rigorously trained, and constantly monitored to deliver the highest standards of protection.</p>
+            <div class="service-grid">
+              <div class="service-item reveal">
+                <div class="service-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </div>
+                <h4>Personal Guards</h4>
+                <p>Dedicated close-protection personnel for executives, dignitaries, and high-profile individuals.</p>
+              </div>
+              <div class="service-item reveal reveal-delay-1">
+                <div class="service-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                </div>
+                <h4>Mobile Escort</h4>
+                <p>Armed vehicular convoy and escort services for personnel and asset movement.</p>
+              </div>
+              <div class="service-item reveal reveal-delay-2">
+                <div class="service-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </div>
+                <h4>Building Security</h4>
+                <p>24/7 stationary and roving guard coverage for commercial buildings and offices.</p>
+              </div>
+              <div class="service-item reveal">
+                <div class="service-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+                </div>
+                <h4>Residential Compound</h4>
+                <p>Comprehensive security for gated communities, housing societies, and residential complexes.</p>
+              </div>
+              <div class="service-item reveal reveal-delay-1">
+                <div class="service-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                </div>
+                <h4>Assets Security</h4>
+                <p>Protection of high-value assets, equipment, and secure cash-in-transit operations.</p>
+              </div>
+              <div class="service-item reveal reveal-delay-2">
+                <div class="service-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v11m0 0H5m4 0h10m0-11v11m0 0h-4"/></svg>
+                </div>
+                <h4>Access Control</h4>
+                <p>Full management of personnel and visitor entry/exit with documented logging systems.</p>
+              </div>
+              <div class="service-item reveal">
+                <div class="service-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+                </div>
+                <h4>Visitor Control</h4>
+                <p>Front-desk screening, visitor logging, badge management, and visitor authorization protocols.</p>
+              </div>
+              <div class="service-item reveal reveal-delay-1">
+                <div class="service-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                </div>
+                <h4>Security Surveys</h4>
+                <p>Comprehensive site risk assessments and vulnerability analyses to identify and address gaps.</p>
+              </div>
+              <div class="service-item reveal reveal-delay-2">
+                <div class="service-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                </div>
+                <h4>Incident Verification</h4>
+                <p>Rapid on-site response and thorough post-incident documentation and reporting.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Security -->
+  <section class="section tech-section" id="tech-svc">
+    <div class="container">
+      <h2 class="section-title reveal">TECHNICAL SECURITY SERVICES</h2>
+      <div class="red-rule reveal"></div>
+      <p class="body-text reveal reveal-delay-1" style="margin-top:8px; max-width:600px">Cutting-edge technology solutions to complement our physical security personnel, creating multi-layered protection for your premises.</p>
+      <div class="tech-cards">
+        <div class="tech-card reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="7" x2="7" y2="7"/><line x1="2" y1="17" x2="7" y2="17"/><line x1="17" y1="17" x2="22" y2="17"/><line x1="17" y1="7" x2="22" y2="7"/></svg>
+          <h4>CCTV Surveillance</h4>
+        </div>
+        <div class="tech-card reveal reveal-delay-1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          <h4>Access Control System</h4>
+        </div>
+        <div class="tech-card reveal reveal-delay-2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h20M12 2v20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/></svg>
+          <h4>Walkthrough Gates</h4>
+        </div>
+        <div class="tech-card reveal reveal-delay-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          <h4>Barriers & Blockers</h4>
+        </div>
+        <div class="tech-card reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 010 8.49m-8.48-.01a6 6 0 010-8.49m11.31-2.82a10 10 0 010 14.14m-14.14 0a10 10 0 010-14.14"/></svg>
+          <h4>Metal / Explosive Detection</h4>
+        </div>
+        <div class="tech-card reveal reveal-delay-1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          <h4>Vehicle / Body X-Ray Scanner</h4>
+        </div>
+        <div class="tech-card reveal reveal-delay-2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <h4>Bulletproof Vests</h4>
+        </div>
+        <div class="tech-card reveal reveal-delay-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <h4>Security Micron Film (Blast)</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Consultancy -->
+  <section class="section" id="consult-svc" style="background:var(--navy)">
+    <div class="container">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center">
+        <div>
+          <h2 class="section-title white reveal">CONSULTANCY SERVICES</h2>
+          <div class="red-rule reveal"></div>
+          <p class="body-text white reveal reveal-delay-2" style="margin-top:8px">Guards & Guides maintains an external team of experienced officers with vast expertise in intelligence and security. All consultancy services are tailored to the specific needs of each client.</p>
+          <div style="margin-top:32px; display:flex; flex-direction:column; gap:12px;">
+            <div class="reveal" style="display:flex;gap:14px;align-items:center;padding:14px;background:rgba(255,255,255,0.05);">
+              <div style="width:8px;height:8px;background:var(--red);flex-shrink:0;"></div>
+              <span style="font-family:var(--font-condensed);color:rgba(255,255,255,0.75);font-size:15px;letter-spacing:0.5px">Security Risk Assessment & Site Surveys</span>
+            </div>
+            <div class="reveal reveal-delay-1" style="display:flex;gap:14px;align-items:center;padding:14px;background:rgba(255,255,255,0.05);">
+              <div style="width:8px;height:8px;background:var(--red);flex-shrink:0;"></div>
+              <span style="font-family:var(--font-condensed);color:rgba(255,255,255,0.75);font-size:15px;letter-spacing:0.5px">Threat & Vulnerability Analysis</span>
+            </div>
+            <div class="reveal reveal-delay-2" style="display:flex;gap:14px;align-items:center;padding:14px;background:rgba(255,255,255,0.05);">
+              <div style="width:8px;height:8px;background:var(--red);flex-shrink:0;"></div>
+              <span style="font-family:var(--font-condensed);color:rgba(255,255,255,0.75);font-size:15px;letter-spacing:0.5px">Security Protocol Design & Implementation</span>
+            </div>
+            <div class="reveal reveal-delay-3" style="display:flex;gap:14px;align-items:center;padding:14px;background:rgba(255,255,255,0.05);">
+              <div style="width:8px;height:8px;background:var(--red);flex-shrink:0;"></div>
+              <span style="font-family:var(--font-condensed);color:rgba(255,255,255,0.75);font-size:15px;letter-spacing:0.5px">Intelligence Advisory — As Per Client Requirements</span>
+            </div>
+          </div>
+        </div>
+        <div style="background:var(--navy-light);padding:48px;border-left:4px solid var(--red);" class="reveal reveal-delay-2">
+          <div style="font-family:var(--font-display);font-size:20px;color:var(--red);letter-spacing:2px;margin-bottom:20px">CUSTOMER LIAISON</div>
+          <p style="font-family:var(--font-serif);font-size:15px;color:rgba(255,255,255,0.7);line-height:1.8;">A dedicated supervisor is assigned to every contracted site. Their role is to liaise with clients on a regular basis, ensuring smooth operations and rapid resolution of any issues that arise.</p>
+          <p style="font-family:var(--font-serif);font-size:15px;color:rgba(255,255,255,0.7);line-height:1.8;margin-top:16px">Our success in retaining clients is built on maintaining close contact and forming strong, lasting working relationships.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Weapons -->
+  <section class="section weapons-section" id="weapons-svc">
+    <div class="container">
+      <h2 class="section-title white reveal">LICENSED WEAPONS INVENTORY</h2>
+      <div class="red-rule reveal"></div>
+      <p class="weapons-note reveal reveal-delay-1">⚠ All weapons are government-licensed and deployed strictly in compliance with applicable laws and regulations.</p>
+      <table class="weapons-table">
+        <tr class="reveal"><td>Guns</td><td>Pump Action / 12 Bore</td></tr>
+        <tr class="reveal reveal-delay-1"><td>Rifles</td><td>7MM / 8MM Semi-Automatic, 44 Bore</td></tr>
+        <tr class="reveal reveal-delay-2"><td>Pistols</td><td>30 Bore 9MM, 32 Bore, .22 Bore</td></tr>
+        <tr class="reveal reveal-delay-3"><td>Revolvers</td><td>32 Bore, 22 Bore</td></tr>
+        <tr class="reveal"><td>Shotguns</td><td>Semi-Auto Repeater / 12 Bore</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2 class="section-title white reveal">GET A CUSTOMIZED SECURITY PLAN</h2>
+      <p class="body-text white reveal reveal-delay-1" style="max-width:480px;margin:16px auto 36px">Tell us your requirements and we'll design the perfect security solution for your premises.</p>
+      <a class="btn btn-white reveal reveal-delay-2" onclick="showPage('contact')">Request Quote →</a>
+    </div>
+  </section>
+
+</div><!-- /page-services -->
+
+
+<!-- ================================================================
+     PAGE: WHY US
+     ================================================================ -->
+<div id="page-why" class="page">
+
+  <div class="inner-hero">
+    <div class="container">
+      <h1 class="section-title white reveal">WHY CHOOSE GGS SECURITY</h1>
+      <p class="inner-hero-subtitle reveal reveal-delay-1">Military-grade professionalism, competitive rates, and 24/7 command & control — the GGS advantage.</p>
+      <div class="breadcrumb reveal reveal-delay-2">Home › <span>Why Choose Us</span></div>
+    </div>
+  </div>
+
+  <!-- Differentiator 1 -->
+  <div class="differentiator">
+    <div class="container">
+      <div class="diff-grid">
+        <div class="diff-vector-wrap reveal">
+          <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="diff-vector-svg">
+            <rect width="400" height="400" rx="8" fill="#1A1F2E"/>
+            <rect x="20" y="20" width="360" height="360" rx="4" fill="#252B3B" stroke="rgba(200,16,46,0.2)" stroke-width="1"/>
+            <!-- Person silhouette -->
+            <circle cx="200" cy="120" r="40" fill="rgba(200,16,46,0.15)" stroke="#C8102E" stroke-width="3"/>
+            <path d="M130 260C130 220 160 190 200 190C240 190 270 220 270 260" fill="rgba(200,16,46,0.1)" stroke="#C8102E" stroke-width="3"/>
+            <!-- Briefcase -->
+            <rect x="170" y="280" width="60" height="45" rx="6" fill="rgba(200,16,46,0.2)" stroke="#C8102E" stroke-width="2.5"/>
+            <path d="M185 280V270C185 264 190 260 195 260H205C210 260 215 264 215 270V280" stroke="#C8102E" stroke-width="2.5" fill="none"/>
+            <line x1="200" y1="295" x2="200" y2="310" stroke="#C8102E" stroke-width="2"/>
+            <!-- Star badges -->
+            <circle cx="100" cy="100" r="8" fill="#C8102E" opacity="0.3"/>
+            <circle cx="300" cy="100" r="8" fill="#C8102E" opacity="0.3"/>
+            <circle cx="100" cy="300" r="6" fill="#C8102E" opacity="0.2"/>
+            <circle cx="300" cy="300" r="6" fill="#C8102E" opacity="0.2"/>
+            <!-- Decorative lines -->
+            <line x1="60" y1="170" x2="130" y2="170" stroke="rgba(200,16,46,0.15)" stroke-width="1"/>
+            <line x1="270" y1="170" x2="340" y2="170" stroke="rgba(200,16,46,0.15)" stroke-width="1"/>
+            <!-- Label bar -->
+            <rect x="120" y="345" width="160" height="24" rx="4" fill="rgba(200,16,46,0.15)"/>
+            <line x1="140" y1="357" x2="260" y2="357" stroke="#C8102E" stroke-width="1.5" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="diff-text">
+          <h2 class="reveal">EXPERIENCED MANAGEMENT</h2>
+          <div class="red-rule reveal"></div>
+          <p class="body-text reveal reveal-delay-1" style="margin-top:8px">As managers form the core of our service, we take great care to select the best in the industry. Our team of dedicated professional managers have proven experience in the security sector and are committed to continuous improvement of service delivery.</p>
+          <p class="body-text reveal reveal-delay-1" style="margin-top:16px">The ability of our managers to perform their roles efficiently and professionally is what directly reflects in the quality of service our clients receive every single day.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Differentiator 2 -->
+  <div class="differentiator">
+    <div class="container">
+      <div class="diff-grid reverse">
+        <div class="diff-vector-wrap reveal">
+          <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="diff-vector-svg">
+            <rect width="400" height="400" rx="8" fill="#1A1F2E"/>
+            <rect x="20" y="20" width="360" height="360" rx="4" fill="#252B3B" stroke="rgba(200,16,46,0.2)" stroke-width="1"/>
+            <!-- Dollar/Currency circle -->
+            <circle cx="200" cy="170" r="70" fill="rgba(200,16,46,0.1)" stroke="#C8102E" stroke-width="3"/>
+            <text x="200" y="190" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="72" fill="#C8102E" opacity="0.8">₨</text>
+            <!-- Down arrow (cost reduction) -->
+            <path d="M120 270L200 330L280 270" stroke="#C8102E" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="200" y1="250" x2="200" y2="330" stroke="#C8102E" stroke-width="3" stroke-linecap="round"/>
+            <!-- Bar chart -->
+            <rect x="80" y="310" width="30" height="50" rx="2" fill="rgba(200,16,46,0.25)"/>
+            <rect x="120" y="290" width="30" height="70" rx="2" fill="rgba(200,16,46,0.35)"/>
+            <rect x="250" y="300" width="30" height="60" rx="2" fill="rgba(200,16,46,0.25)"/>
+            <rect x="290" y="280" width="30" height="80" rx="2" fill="rgba(200,16,46,0.35)"/>
+            <!-- Checkmark -->
+            <path d="M310 100L330 120L360 80" stroke="#C8102E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+            <!-- Decorative dots -->
+            <circle cx="60" cy="80" r="4" fill="#C8102E" opacity="0.2"/>
+            <circle cx="80" cy="60" r="3" fill="#C8102E" opacity="0.15"/>
+          </svg>
+        </div>
+        <div class="diff-text">
+          <h2 class="reveal">COMPETITIVE RATES</h2>
+          <div class="red-rule reveal"></div>
+          <p class="body-text reveal reveal-delay-1" style="margin-top:8px">With changing trends in the global economy, it has become necessary for companies to cut costs without compromising on security. We work with clients to reduce excessive security spend while maintaining a professional service second to none.</p>
+          <p class="body-text reveal reveal-delay-1" style="margin-top:16px">By employing economies of scale, we keep our cost of service lower than competitors, attracting a larger market share while making reasonable profits and delivering excellent quality.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Differentiator 3 -->
+  <div class="differentiator">
+    <div class="container">
+      <div class="diff-grid">
+        <div class="diff-vector-wrap reveal">
+          <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="diff-vector-svg">
+            <rect width="400" height="400" rx="8" fill="#1A1F2E"/>
+            <rect x="20" y="20" width="360" height="360" rx="4" fill="#252B3B" stroke="rgba(200,16,46,0.2)" stroke-width="1"/>
+            <!-- Shield with person -->
+            <path d="M200 60L100 110V200C100 270 200 330 200 330C200 330 300 270 300 200V110L200 60Z" fill="rgba(200,16,46,0.08)" stroke="#C8102E" stroke-width="3"/>
+            <!-- Person inside shield -->
+            <circle cx="200" cy="150" r="28" fill="rgba(200,16,46,0.15)" stroke="#C8102E" stroke-width="2"/>
+            <path d="M160 230C160 200 175 185 200 185C225 185 240 200 240 230" fill="rgba(200,16,46,0.1)" stroke="#C8102E" stroke-width="2"/>
+            <!-- Star/medal -->
+            <polygon points="200,250 206,266 224,266 210,276 215,292 200,282 185,292 190,276 176,266 194,266" fill="#C8102E" opacity="0.4"/>
+            <!-- Fitness indicators -->
+            <path d="M80 180L100 160L120 180" stroke="#C8102E" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+            <path d="M280 180L300 160L320 180" stroke="#C8102E" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+            <!-- Checkmarks -->
+            <path d="M70 310L80 320L100 300" stroke="#C8102E" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+            <path d="M300 310L310 320L330 300" stroke="#C8102E" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+            <!-- Bottom bar -->
+            <rect x="130" y="345" width="140" height="20" rx="4" fill="rgba(200,16,46,0.15)"/>
+          </svg>
+        </div>
+        <div class="diff-text">
+          <h2 class="reveal">MERIT-BASED RECRUITMENT</h2>
+          <div class="red-rule reveal"></div>
+          <p class="body-text reveal reveal-delay-1" style="margin-top:8px">Security guards are enrolled strictly on merit after rigorous induction procedures — including physical fitness, strength, and mental alertness testing. Most of our guards are veterans from the Pakistan Armed Forces.</p>
+          <p class="body-text reveal reveal-delay-1" style="margin-top:16px">Each Regional Office operates a training room to enhance weapon handling, tactical response, and situational awareness for all guard categories.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Differentiator 4 -->
+  <div class="differentiator">
+    <div class="container">
+      <div class="diff-grid reverse">
+        <div class="diff-vector-wrap reveal">
+          <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="diff-vector-svg">
+            <rect width="400" height="400" rx="8" fill="#1A1F2E"/>
+            <rect x="20" y="20" width="360" height="360" rx="4" fill="#252B3B" stroke="rgba(200,16,46,0.2)" stroke-width="1"/>
+            <!-- Monitor screens -->
+            <rect x="60" y="80" width="130" height="90" rx="6" fill="rgba(200,16,46,0.08)" stroke="#C8102E" stroke-width="2"/>
+            <rect x="210" y="80" width="130" height="90" rx="6" fill="rgba(200,16,46,0.08)" stroke="#C8102E" stroke-width="2"/>
+            <rect x="60" y="190" width="130" height="90" rx="6" fill="rgba(200,16,46,0.08)" stroke="#C8102E" stroke-width="2"/>
+            <rect x="210" y="190" width="130" height="90" rx="6" fill="rgba(200,16,46,0.08)" stroke="#C8102E" stroke-width="2"/>
+            <!-- Screen content lines -->
+            <line x1="80" y1="110" x2="170" y2="110" stroke="#C8102E" stroke-width="1" opacity="0.3"/>
+            <line x1="80" y1="130" x2="150" y2="130" stroke="#C8102E" stroke-width="1" opacity="0.2"/>
+            <line x1="230" y1="110" x2="320" y2="110" stroke="#C8102E" stroke-width="1" opacity="0.3"/>
+            <line x1="230" y1="130" x2="290" y2="130" stroke="#C8102E" stroke-width="1" opacity="0.2"/>
+            <!-- Signal waves -->
+            <circle cx="200" cy="150" r="15" fill="none" stroke="#C8102E" stroke-width="2" opacity="0.4"/>
+            <circle cx="200" cy="150" r="30" fill="none" stroke="#C8102E" stroke-width="1" opacity="0.2"/>
+            <circle cx="200" cy="150" r="45" fill="none" stroke="#C8102E" stroke-width="1" opacity="0.1"/>
+            <!-- 24/7 text -->
+            <text x="200" y="330" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="48" fill="#C8102E" opacity="0.5">24/7</text>
+            <!-- Clock -->
+            <circle cx="200" cy="350" r="0" fill="none"/>
+            <!-- Pulse dot -->
+            <circle cx="125" cy="235" r="6" fill="#C8102E" opacity="0.6"/>
+            <circle cx="275" cy="125" r="6" fill="#C8102E" opacity="0.6"/>
+          </svg>
+        </div>
+        <div class="diff-text">
+          <h2 class="reveal">24/7 COMMAND & CONTROL</h2>
+          <div class="red-rule reveal"></div>
+          <p class="body-text reveal reveal-delay-1" style="margin-top:8px">Guards & Guides operates throughout Pakistan with its head office in Islamabad and a network of regional offices. Our Command and Control Centre runs around the clock to monitor deployed guard performance at all sites.</p>
+          <p class="body-text reveal reveal-delay-1" style="margin-top:16px">A dedicated duty officer is on the desk 24/7, maintaining constant contact with regional and sub-offices and receiving daily feedback to ensure nothing slips through the cracks.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Recruitment Deep Dive -->
+  <section class="section recruitment-section">
+    <div class="container">
+      <div style="text-align:center; margin-bottom:8px">
+        <h2 class="section-title white reveal">OUR RECRUITMENT PROCESS</h2>
+      </div>
+      <div class="recruitment-grid">
+        <div class="recruit-card reveal">
+          <div class="recruit-card-num">01</div>
+          <h4>SOURCE</h4>
+          <p>Retired military personnel aged 35–45, recruited from fighting arms — smart, alert, and proficient in weapons. Civilian guards aged 22–35 deployed on request. Own training systems for all personnel.</p>
+        </div>
+        <div class="recruit-card reveal reveal-delay-1">
+          <div class="recruit-card-num">02</div>
+          <h4>SCREENING</h4>
+          <p>Vigorous screening via clearance from Police, Army Record Office, NADRA, and previous employers. Only verified, trustworthy individuals join our ranks.</p>
+        </div>
+        <div class="recruit-card reveal reveal-delay-2">
+          <div class="recruit-card-num">03</div>
+          <h4>BENEFITS</h4>
+          <p>Boarding and lodging where required, military hospital access for ex-service personnel, disability benefits, and military pension entitlements fully maintained.</p>
+        </div>
+        <div class="recruit-card reveal reveal-delay-3">
+          <div class="recruit-card-num">04</div>
+          <h4>CULTURE</h4>
+          <p>Integrity-first culture. Maximum 12-hour shifts. Fair and realistic wages. No overstretching of resources. All staff are cooperative, disciplined, and fully trained.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Monitoring -->
+  <section class="section monitoring-section">
+    <div class="container">
+      <div class="monitoring-grid">
+        <div>
+          <h2 class="section-title reveal">MONITORING & EVALUATION</h2>
+          <div class="red-rule reveal"></div>
+          <p class="body-text reveal reveal-delay-1" style="margin-top:8px; margin-bottom:32px">Our M&E framework exists not to inspect, but to facilitate — identifying facts and faults in operations and making remedies accordingly.</p>
+          <ul class="monitoring-steps">
+            <li class="monitoring-step reveal">
+              <div class="m-step-num">1</div>
+              <div class="m-step-content">
+                <h5>Daily Supervisor Checks</h5>
+                <p>Duty supervisors inspect guard performance at all locations daily, reporting directly to Manager Operations.</p>
+              </div>
+            </li>
+            <li class="monitoring-step reveal reveal-delay-1">
+              <div class="m-step-num">2</div>
+              <div class="m-step-content">
+                <h5>Surprise Inspections</h5>
+                <p>Random surprise checks on uniforms, weapons, turnout, and guard performance at any time.</p>
+              </div>
+            </li>
+            <li class="monitoring-step reveal reveal-delay-2">
+              <div class="m-step-num">3</div>
+              <div class="m-step-content">
+                <h5>Monthly Client Feedback</h5>
+                <p>Structured feedback collection from clients every month to measure satisfaction and improve service.</p>
+              </div>
+            </li>
+            <li class="monitoring-step reveal reveal-delay-3">
+              <div class="m-step-num">4</div>
+              <div class="m-step-content">
+                <h5>Root Cause Analysis</h5>
+                <p>Systematic analysis of any nonconformity to prevent recurrence through documented corrective action.</p>
+              </div>
+            </li>
+            <li class="monitoring-step reveal">
+              <div class="m-step-num">5</div>
+              <div class="m-step-content">
+                <h5>Preventative Action</h5>
+                <p>Proactive identification and elimination of potential problems before they affect client service.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="reveal reveal-delay-1" style="position:relative;">
+          <div style="width:100%;height:500px;display:flex;align-items:center;justify-content:center;background:#1A1F2E;border:1px solid rgba(200,16,46,0.15);">
+            <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:70%;max-width:320px;height:auto;">
+              <circle cx="200" cy="160" r="80" fill="rgba(200,16,46,0.08)" stroke="#C8102E" stroke-width="3"/>
+              <path d="M170 160L190 180L235 140" stroke="#C8102E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="100" y="270" width="200" height="8" rx="4" fill="rgba(200,16,46,0.15)"/>
+              <rect x="100" y="270" width="140" height="8" rx="4" fill="rgba(200,16,46,0.4)"/>
+              <rect x="100" y="295" width="200" height="8" rx="4" fill="rgba(200,16,46,0.15)"/>
+              <rect x="100" y="295" width="180" height="8" rx="4" fill="rgba(200,16,46,0.35)"/>
+              <rect x="100" y="320" width="200" height="8" rx="4" fill="rgba(200,16,46,0.15)"/>
+              <rect x="100" y="320" width="200" height="8" rx="4" fill="rgba(200,16,46,0.3)"/>
+              <circle cx="80" cy="274" r="6" fill="#C8102E" opacity="0.5"/>
+              <circle cx="80" cy="299" r="6" fill="#C8102E" opacity="0.5"/>
+              <circle cx="80" cy="324" r="6" fill="#C8102E" opacity="0.5"/>
+              <!-- Eye/monitor icon -->
+              <ellipse cx="200" cy="80" rx="30" ry="18" fill="none" stroke="#C8102E" stroke-width="2" opacity="0.4"/>
+              <circle cx="200" cy="80" r="6" fill="#C8102E" opacity="0.3"/>
+            </svg>
+          </div>
+          <div style="position:absolute;bottom:24px;left:24px;right:24px;background:var(--navy);padding:24px;border-left:4px solid var(--red);">
+            <div style="font-family:var(--font-display);font-size:22px;color:white;letter-spacing:1px;margin-bottom:8px">ZERO TOLERANCE</div>
+            <p style="font-size:13px;color:rgba(255,255,255,0.6);line-height:1.6">The margin of error in safety and security is minimal. Appropriate action is taken immediately for any violation of standards.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2 class="section-title white reveal">REQUEST A SECURITY ASSESSMENT</h2>
+      <p class="body-text white reveal reveal-delay-1" style="max-width:520px;margin:16px auto 36px">Tell us your location, risk level, and coverage needs — we’ll recommend a plan with the right manpower and supervision.</p>
+      <a class="btn btn-white reveal reveal-delay-2" onclick="showPage('contact')">Contact Us →</a>
+    </div>
+  </section>
+
+</div><!-- /page-why -->
+
+<!-- ================================================================
+     PAGE: CONTACT
+     ================================================================ -->
+<div id="page-contact" class="page">
+
+  <div class="inner-hero">
+    <div class="container">
+      <h1 class="section-title white reveal">GET IN TOUCH</h1>
+      <p class="inner-hero-subtitle reveal reveal-delay-1">Ready to secure your premises? Reach out for a customized security assessment — we respond within 24 hours.</p>
+      <div class="breadcrumb reveal reveal-delay-2">Home › <span>Contact</span></div>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-card reveal">
+        <div class="contact-left">
+          <h2 class="section-title white">OFFICE INFO</h2>
+          
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div class="contact-detail-text">
+              <div class="contact-detail-label">Phone Numbers</div>
+              <div class="contact-detail-value">
+                <a href="tel:+923312222582">+92 331 2222582</a><br>
+                <a href="tel:+923350000695">+92 335 0000695</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="contact-detail-text">
+              <div class="contact-detail-label">Email Address</div>
+              <div class="contact-detail-value">
+                <a href="mailto:info@guardsandguides.com">info@guardsandguides.com</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="contact-detail-text">
+              <div class="contact-detail-label">Head Office</div>
+              <div class="contact-detail-value">
+                Giga Downtown, Islamabad
+                <small>Federal Capital Territory</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m-1 4h1m5-12h1m-1 4h1m-1 4h1"/></svg>
+            </div>
+            <div class="contact-detail-text">
+              <div class="contact-detail-label">Regional Offices</div>
+              <div class="contact-detail-value">
+                Punjab <small>Lahore, DHA Phase 2</small>
+                KPK <small>Peshawar, Hayatabad</small>
+                Kashmir <small>Muzaffarabad, Chattar</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div class="contact-detail-text">
+              <div class="contact-detail-label">Availability</div>
+              <div class="contact-detail-value">
+                24 / 7 Operations Center
+                <small>Always Active Monitoring</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <h2>SEND A REQUEST</h2>
+      <div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Full Name *</label>
+            <input type="text" class="form-input" placeholder="Your full name">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Organization *</label>
+            <input type="text" class="form-input" placeholder="Company / Organization">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Email Address *</label>
+            <input type="email" class="form-input" placeholder="your@email.com">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone Number *</label>
+            <input type="tel" class="form-input" placeholder="+92 xxx xxxxxxx">
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Service Required</label>
+          <select class="form-select">
+            <option value="">— Select a service —</option>
+            <option>Guard Services</option>
+            <option>Technical Security Systems</option>
+            <option>Consultancy Services</option>
+            <option>Events Security</option>
+            <option>Mobile Escort</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Message / Requirements</label>
+          <textarea class="form-textarea" placeholder="Describe your security requirements, premises size, number of locations, specific needs..."></textarea>
+        </div>
+        <button class="form-submit" onclick="handleFormSubmit()">SEND REQUEST →</button>
+        <p class="form-note">🔒 Your information is kept strictly confidential.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Emergency Banner -->
+  <div class="emergency-banner">
+    <div class="container">
+      <div class="eyebrow reveal" style="justify-content:center; color:rgba(255,255,255,0.7)">24/7 Command & Control</div>
+      <h2 class="section-title white reveal reveal-delay-1">SECURITY EMERGENCY?</h2>
+      <p class="body-text white reveal reveal-delay-2" style="max-width:480px; margin:12px auto 0">Our Command & Control Centre operates round the clock. Call us immediately.</p>
+      <span class="emergency-phone reveal reveal-delay-2">+92 331 2222582</span>
+      <a class="btn btn-outline-white reveal reveal-delay-3" href="tel:+923312222582">Call Now →</a>
+    </div>
+  </div>
+
+  <!-- Office Card -->
+  <div class="office-section">
+    <div class="container">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center;">
+        <div>
+          <div class="eyebrow reveal" style="color:var(--red)">Find Us</div>
+          <h3 class="section-title white reveal reveal-delay-1" style="font-size:36px">HEAD OFFICE</h3>
+          <div class="red-rule reveal reveal-delay-1"></div>
+          <p style="font-family:var(--font-condensed);font-size:16px;color:rgba(255,255,255,0.6);line-height:1.7;margin-top:12px" class="reveal reveal-delay-2">
+            Giga Downtown (Area)<br>
+            Islamabad
+          </p>
+          <div style="margin-top:28px;display:flex;gap:16px;flex-wrap:wrap;" class="reveal reveal-delay-3">
+            <a href="tel:+923312222582" class="btn btn-red" style="font-size:13px">📞 +92 331 2222582</a>
+            <a href="mailto:info@guardsandguides.com" class="btn btn-outline-white" style="font-size:13px">✉ Email Us</a>
+          </div>
+          <div class="regional-mini reveal reveal-delay-3">
+            <div class="regional-mini-title">Regional Offices</div>
+            <div class="regional-mini-items">
+              <div><strong>Punjab:</strong> Lahore (DHA Phase 2)</div>
+              <div><strong>KPK:</strong> Peshawar (Hayatabad)</div>
+              <div><strong>Kashmir:</strong> Muzaffarabad (Chattar)</div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <div class="office-card">
+            <h3>HEAD OFFICE — ISLAMABAD</h3>
+            <p>
+              Giga Downtown (Area)<br>
+              Islamabad<br><br>
+              <strong style="color:var(--red)">Tel:</strong> +92 331 2222582<br>
+              <strong style="color:var(--red)">Tel:</strong> +92 335 0000695<br>
+              <strong style="color:var(--red)">Tel:</strong> +92 300 1234567<br>
+              <strong style="color:var(--red)">Tel:</strong> +92 311 1234567<br>
+              <strong style="color:var(--red)">Email:</strong> info@guardsandguides.com<br>
+              <strong style="color:var(--red)">Web:</strong> www.guardsandguides.com
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /page-contact -->
+
+
+<!-- ================================================================
+     FOOTER
+     ================================================================ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-icon"><span>GG</span></div>
+          <div class="footer-logo-name">GUARDS & GUIDES</div>
+        </div>
+        <div class="footer-tagline">Striving for Excellence</div>
+        <p class="footer-desc">Licensed security services company headquartered in Islamabad, serving clients across Pakistan with armed guard services, technical security, and expert consultancy.</p>
+      </div>
+      <div class="footer-nav">
+        <h4>Quick Links</h4>
+        <a class="footer-link" onclick="showPage('home')">Home</a>
+        <a class="footer-link" onclick="showPage('about')">About Us</a>
+        <a class="footer-link" onclick="showPage('services')">Services</a>
+        <a class="footer-link" onclick="showPage('why')">Why Choose Us</a>
+        <a class="footer-link" onclick="showPage('contact')">Contact</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Info</h4>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <span><a href="tel:+923312222582">+92 331 2222582</a><br><a href="tel:+923350000695">+92 335 0000695</a><br><a href="tel:+923001234567">+92 300 1234567</a><br><a href="tel:+923111234567">+92 311 1234567</a></span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span><a href="mailto:info@guardsandguides.com">info@guardsandguides.com</a></span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Giga Downtown (Area)<br>Islamabad</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>24 / 7 — Always Available</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Guards & Guides Security Services (Pvt.) Ltd. All rights reserved.</p>
+      <div class="footer-badges">
+        <div class="footer-badge">Licensed</div>
+        <div class="footer-badge">NOC Certified</div>
+        <div class="footer-badge">Pakistan</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
